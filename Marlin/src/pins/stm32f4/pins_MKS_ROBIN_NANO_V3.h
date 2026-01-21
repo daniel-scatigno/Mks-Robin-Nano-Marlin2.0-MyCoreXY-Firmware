@@ -71,4 +71,23 @@
   #endif
 #endif
 
+#if ENABLED(REPRAP_DISCOUNT_FULL_GRAPHIC_SMART_CONTROLLER)
+
+  #define BEEPER_PIN        PC6
+  #define BTN_EN1           PC2
+  #define BTN_EN2           PC3
+  #define BTN_ENC           PA15
+
+  #define LCD_PINS_RS       PC0
+  #define LCD_PINS_ENABLE   PC1
+  #define LCD_PINS_D4       PC7
+  #define LCD_PINS_D5       PC8
+  #define LCD_PINS_D6       PC9
+  #define LCD_PINS_D7       PC10
+
+#endif
+#define LCD_BACKLIGHT_PIN PC11
+
+
+
 #include "pins_MKS_ROBIN_NANO_V3_common.h"
